@@ -1,0 +1,26 @@
+Column Name,Data Type,Missing Values,Unique Values
+age,int64,0,43
+gender,object,0,3
+marital_status,object,0,3
+education_level,object,0,4
+employment_status,object,0,4
+sleep_hours,float64,0,71
+physical_activity_hours_per_week,float64,0,151
+screen_time_hours_per_day,float64,0,111
+social_support_score,int64,0,10
+work_stress_level,int64,0,10
+academic_pressure_level,int64,0,10
+job_satisfaction_score,int64,0,10
+financial_stress_level,int64,0,10
+working_hours_per_week,int64,0,51
+anxiety_score,int64,0,10
+depression_score,int64,0,10
+stress_level,int64,0,10
+mood_swings_frequency,int64,0,10
+concentration_difficulty_level,int64,0,10
+panic_attack_history,int64,0,2
+family_history_mental_illness,int64,0,2
+previous_mental_health_diagnosis,int64,0,2
+therapy_history,int64,0,2
+substance_use,int64,0,2
+mental_health_risk,int64,0,3

@@ -1,0 +1,163 @@
+Model,Year,Fuel Type,Horsepower,Turbo (Yes/No),Base Price (USD),Product_ID,Region,Color,Sales Volume
+Urus,2020,Gasoline,641,Yes,230000,100,EMEA,Black,4500
+Urus,2020,Gasoline,641,Yes,230000,100,Americas,White,4800
+Urus,2020,Gasoline,641,Yes,230000,100,APAC,Red,2700
+Urus,2020,Gasoline,641,Yes,240000,101,EMEA,Black,4500
+Urus,2020,Gasoline,641,Yes,240000,101,Americas,White,4800
+Urus,2020,Gasoline,641,Yes,240000,101,APAC,Red,2700
+Urus,2020,Gasoline,641,Yes,235000,102,EMEA,Black,4500
+Urus,2020,Gasoline,641,Yes,235000,102,Americas,White,4800
+Urus,2020,Gasoline,641,Yes,235000,102,APAC,Red,2700
+Huracán,2020,Gasoline,631,Yes,260000,103,EMEA,Yellow,2500
+Huracán,2020,Gasoline,631,Yes,260000,103,Americas,Orange,2600
+Huracán,2020,Gasoline,631,Yes,260000,103,APAC,Black,1500
+Huracán,2020,Gasoline,631,Yes,270000,104,EMEA,Yellow,2500
+Huracán,2020,Gasoline,631,Yes,270000,104,Americas,Orange,2600
+Huracán,2020,Gasoline,631,Yes,270000,104,APAC,Black,1500
+Huracán,2020,Gasoline,631,Yes,265000,105,EMEA,Yellow,2500
+Huracán,2020,Gasoline,631,Yes,265000,105,Americas,Orange,2600
+Huracán,2020,Gasoline,631,Yes,265000,105,APAC,Black,1500
+Aventador,2020,Gasoline,769,Yes,550000,106,EMEA,Black,600
+Aventador,2020,Gasoline,769,Yes,550000,106,Americas,White,650
+Aventador,2020,Gasoline,769,Yes,550000,106,APAC,Red,400
+Aventador,2020,Gasoline,769,Yes,560000,107,EMEA,Black,600
+Aventador,2020,Gasoline,769,Yes,560000,107,Americas,White,650
+Aventador,2020,Gasoline,769,Yes,560000,107,APAC,Red,400
+Aventador,2020,Gasoline,769,Yes,555000,108,EMEA,Black,600
+Aventador,2020,Gasoline,769,Yes,555000,108,Americas,White,650
+Aventador,2020,Gasoline,769,Yes,555000,108,APAC,Red,400
+Urus,2021,Gasoline,641,Yes,235000,109,EMEA,Silver,5021
+Urus,2021,Gasoline,641,Yes,235000,109,Americas,Black,5200
+Urus,2021,Gasoline,641,Yes,235000,109,APAC,White,2780
+Urus,2021,Gasoline,641,Yes,245000,110,EMEA,Silver,5021
+Urus,2021,Gasoline,641,Yes,245000,110,Americas,Black,5200
+Urus,2021,Gasoline,641,Yes,245000,110,APAC,White,2780
+Urus,2021,Gasoline,641,Yes,240000,111,EMEA,Silver,5021
+Urus,2021,Gasoline,641,Yes,240000,111,Americas,Black,5200
+Urus,2021,Gasoline,641,Yes,240000,111,APAC,White,2780
+Huracán,2021,Gasoline,631,Yes,265000,112,EMEA,Yellow,2586
+Huracán,2021,Gasoline,631,Yes,265000,112,Americas,Orange,2700
+Huracán,2021,Gasoline,631,Yes,265000,112,APAC,Black,1520
+Huracán,2021,Gasoline,631,Yes,275000,113,EMEA,Yellow,2586
+Huracán,2021,Gasoline,631,Yes,275000,113,Americas,Orange,2700
+Huracán,2021,Gasoline,631,Yes,275000,113,APAC,Black,1520
+Huracán,2021,Gasoline,631,Yes,270000,114,EMEA,Yellow,2586
+Huracán,2021,Gasoline,631,Yes,270000,114,Americas,Orange,2700
+Huracán,2021,Gasoline,631,Yes,270000,114,APAC,Black,1520
+Aventador,2021,Gasoline,769,Yes,560000,115,EMEA,Black,798
+Aventador,2021,Gasoline,769,Yes,560000,115,Americas,White,820
+Aventador,2021,Gasoline,769,Yes,560000,115,APAC,Red,500
+Aventador,2021,Gasoline,769,Yes,570000,116,EMEA,Black,798
+Aventador,2021,Gasoline,769,Yes,570000,116,Americas,White,820
+Aventador,2021,Gasoline,769,Yes,570000,116,APAC,Red,500
+Aventador,2021,Gasoline,769,Yes,565000,117,EMEA,Black,798
+Aventador,2021,Gasoline,769,Yes,565000,117,Americas,White,820
+Aventador,2021,Gasoline,769,Yes,565000,117,APAC,Red,500
+Urus,2022,Gasoline,641,Yes,240000,118,EMEA,Black,5367
+Urus,2022,Gasoline,641,Yes,240000,118,Americas,White,5550
+Urus,2022,Gasoline,641,Yes,240000,118,APAC,Red,3000
+Urus,2022,Gasoline,641,Yes,250000,119,EMEA,Black,5367
+Urus,2022,Gasoline,641,Yes,250000,119,Americas,White,5550
+Urus,2022,Gasoline,641,Yes,250000,119,APAC,Red,3000
+Urus,2022,Gasoline,641,Yes,245000,120,EMEA,Black,5367
+Urus,2022,Gasoline,641,Yes,245000,120,Americas,White,5550
+Urus,2022,Gasoline,641,Yes,245000,120,APAC,Red,3000
+Huracán,2022,Gasoline,631,Yes,270000,121,EMEA,Yellow,3113
+Huracán,2022,Gasoline,631,Yes,270000,121,Americas,Orange,3300
+Huracán,2022,Gasoline,631,Yes,270000,121,APAC,Black,1900
+Huracán,2022,Gasoline,631,Yes,280000,122,EMEA,Yellow,3113
+Huracán,2022,Gasoline,631,Yes,280000,122,Americas,Orange,3300
+Huracán,2022,Gasoline,631,Yes,280000,122,APAC,Black,1900
+Huracán,2022,Gasoline,631,Yes,275000,123,EMEA,Yellow,3113
+Huracán,2022,Gasoline,631,Yes,275000,123,Americas,Orange,3300
+Huracán,2022,Gasoline,631,Yes,275000,123,APAC,Black,1900
+Aventador,2022,Gasoline,769,Yes,570000,124,EMEA,Black,753
+Aventador,2022,Gasoline,769,Yes,570000,124,Americas,White,780
+Aventador,2022,Gasoline,769,Yes,570000,124,APAC,Red,480
+Aventador,2022,Gasoline,769,Yes,580000,125,EMEA,Black,753
+Aventador,2022,Gasoline,769,Yes,580000,125,Americas,White,780
+Aventador,2022,Gasoline,769,Yes,580000,125,APAC,Red,480
+Aventador,2022,Gasoline,769,Yes,575000,126,EMEA,Black,753
+Aventador,2022,Gasoline,769,Yes,575000,126,Americas,White,780
+Aventador,2022,Gasoline,769,Yes,575000,126,APAC,Red,480
+Urus,2023,Gasoline,641,Yes,250000,127,EMEA,Black,6087
+Urus,2023,Gasoline,641,Yes,250000,127,Americas,White,6200
+Urus,2023,Gasoline,641,Yes,250000,127,APAC,Red,3100
+Urus,2023,Gasoline,641,Yes,260000,128,EMEA,Black,6087
+Urus,2023,Gasoline,641,Yes,260000,128,Americas,White,6200
+Urus,2023,Gasoline,641,Yes,260000,128,APAC,Red,3100
+Urus,2023,Gasoline,641,Yes,255000,129,EMEA,Black,6087
+Urus,2023,Gasoline,641,Yes,255000,129,Americas,White,6200
+Urus,2023,Gasoline,641,Yes,255000,129,APAC,Red,3100
+Huracán,2023,Gasoline,631,Yes,280000,130,EMEA,Yellow,3962
+Huracán,2023,Gasoline,631,Yes,280000,130,Americas,Orange,4000
+Huracán,2023,Gasoline,631,Yes,280000,130,APAC,Black,2300
+Huracán,2023,Gasoline,631,Yes,290000,131,EMEA,Yellow,3962
+Huracán,2023,Gasoline,631,Yes,290000,131,Americas,Orange,4000
+Huracán,2023,Gasoline,631,Yes,290000,131,APAC,Black,2300
+Huracán,2023,Gasoline,631,Yes,285000,132,EMEA,Yellow,3962
+Huracán,2023,Gasoline,631,Yes,285000,132,Americas,Orange,4000
+Huracán,2023,Gasoline,631,Yes,285000,132,APAC,Black,2300
+Aventador,2023,Gasoline,769,Yes,580000,133,EMEA,Black,63
+Aventador,2023,Gasoline,769,Yes,580000,133,Americas,White,63
+Aventador,2023,Gasoline,769,Yes,580000,133,APAC,Red,63
+Aventador,2023,Gasoline,769,Yes,590000,134,EMEA,Black,63
+Aventador,2023,Gasoline,769,Yes,590000,134,Americas,White,63
+Aventador,2023,Gasoline,769,Yes,590000,134,APAC,Red,63
+Aventador,2023,Gasoline,769,Yes,585000,135,EMEA,Black,63
+Aventador,2023,Gasoline,769,Yes,585000,135,Americas,White,63
+Aventador,2023,Gasoline,769,Yes,585000,135,APAC,Red,63
+Revuelto,2024,Hybrid,1001,Yes,500000,136,EMEA,Blue,1406
+Revuelto,2024,Hybrid,1001,Yes,500000,136,Americas,White,1500
+Revuelto,2024,Hybrid,1001,Yes,500000,136,APAC,Green,900
+Revuelto,2024,Hybrid,1001,Yes,520000,137,EMEA,Blue,1406
+Revuelto,2024,Hybrid,1001,Yes,520000,137,Americas,White,1500
+Revuelto,2024,Hybrid,1001,Yes,520000,137,APAC,Green,900
+Revuelto,2024,Hybrid,1001,Yes,510000,138,EMEA,Blue,1406
+Revuelto,2024,Hybrid,1001,Yes,510000,138,Americas,White,1500
+Revuelto,2024,Hybrid,1001,Yes,510000,138,APAC,Green,900
+Urus SE,2024,Hybrid,641,Yes,300000,139,EMEA,Black,5662
+Urus SE,2024,Hybrid,641,Yes,300000,139,Americas,Silver,5800
+Urus SE,2024,Hybrid,641,Yes,300000,139,APAC,Red,3150
+Urus SE,2024,Hybrid,641,Yes,320000,140,EMEA,Black,5662
+Urus SE,2024,Hybrid,641,Yes,320000,140,Americas,Silver,5800
+Urus SE,2024,Hybrid,641,Yes,320000,140,APAC,Red,3150
+Urus SE,2024,Hybrid,641,Yes,310000,141,EMEA,Black,5662
+Urus SE,2024,Hybrid,641,Yes,310000,141,Americas,Silver,5800
+Urus SE,2024,Hybrid,641,Yes,310000,141,APAC,Red,3150
+Huracán,2024,Gasoline,631,Yes,290000,142,EMEA,Yellow,3600
+Huracán,2024,Gasoline,631,Yes,290000,142,Americas,Orange,3700
+Huracán,2024,Gasoline,631,Yes,290000,142,APAC,Black,2200
+Huracán,2024,Gasoline,631,Yes,300000,143,EMEA,Yellow,3600
+Huracán,2024,Gasoline,631,Yes,300000,143,Americas,Orange,3700
+Huracán,2024,Gasoline,631,Yes,300000,143,APAC,Black,2200
+Huracán,2024,Gasoline,631,Yes,295000,144,EMEA,Yellow,3600
+Huracán,2024,Gasoline,631,Yes,295000,144,Americas,Orange,3700
+Huracán,2024,Gasoline,631,Yes,295000,144,APAC,Black,2200
+Revuelto,2025,Hybrid,1001,Yes,550000,145,EMEA,Red,1700
+Revuelto,2025,Hybrid,1001,Yes,550000,145,Americas,Blue,1800
+Revuelto,2025,Hybrid,1001,Yes,550000,145,APAC,Black,1650
+Revuelto,2025,Hybrid,1001,Yes,570000,146,EMEA,Red,1700
+Revuelto,2025,Hybrid,1001,Yes,570000,146,Americas,Blue,1800
+Revuelto,2025,Hybrid,1001,Yes,570000,146,APAC,Black,1650
+Revuelto,2025,Hybrid,1001,Yes,560000,147,EMEA,Red,1700
+Revuelto,2025,Hybrid,1001,Yes,560000,147,Americas,Blue,1800
+Revuelto,2025,Hybrid,1001,Yes,560000,147,APAC,Black,1650
+Urus SE,2025,Hybrid,641,Yes,330000,148,EMEA,White,4650
+Urus SE,2025,Hybrid,641,Yes,330000,148,Americas,Black,4800
+Urus SE,2025,Hybrid,641,Yes,330000,148,APAC,Silver,2750
+Urus SE,2025,Hybrid,641,Yes,340000,149,EMEA,White,4650
+Urus SE,2025,Hybrid,641,Yes,340000,149,Americas,Black,4800
+Urus SE,2025,Hybrid,641,Yes,340000,149,APAC,Silver,2750
+Urus SE,2025,Hybrid,641,Yes,335000,150,EMEA,White,4650
+Urus SE,2025,Hybrid,641,Yes,335000,150,Americas,Black,4800
+Urus SE,2025,Hybrid,641,Yes,335000,150,APAC,Silver,2750
+Huracán (Temerario),2025,Hybrid,850,Yes,380000,151,EMEA,Grey,1300
+Huracán (Temerario),2025,Hybrid,850,Yes,380000,151,Americas,Orange,1400
+Huracán (Temerario),2025,Hybrid,850,Yes,380000,151,APAC,White,1150
+Huracán (Temerario),2025,Hybrid,850,Yes,390000,152,EMEA,Grey,1300
+Huracán (Temerario),2025,Hybrid,850,Yes,390000,152,Americas,Orange,1400
+Huracán (Temerario),2025,Hybrid,850,Yes,390000,152,APAC,White,1150
+Huracán (Temerario),2025,Hybrid,850,Yes,385000,153,EMEA,Grey,1300
+Huracán (Temerario),2025,Hybrid,850,Yes,385000,153,Americas,Orange,1400
+Huracán (Temerario),2025,Hybrid,850,Yes,385000,153,APAC,White,1150

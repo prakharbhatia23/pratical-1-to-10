@@ -1,0 +1,55 @@
+Model,Year,Fuel Type,Horsepower,Turbo (Yes/No),Base Price (USD),Product_ID
+Urus,2020,Gasoline,641,Yes,230000,100
+Urus,2020,Gasoline,641,Yes,240000,101
+Urus,2020,Gasoline,641,Yes,235000,102
+Huracán,2020,Gasoline,631,Yes,260000,103
+Huracán,2020,Gasoline,631,Yes,270000,104
+Huracán,2020,Gasoline,631,Yes,265000,105
+Aventador,2020,Gasoline,769,Yes,550000,106
+Aventador,2020,Gasoline,769,Yes,560000,107
+Aventador,2020,Gasoline,769,Yes,555000,108
+Urus,2021,Gasoline,641,Yes,235000,109
+Urus,2021,Gasoline,641,Yes,245000,110
+Urus,2021,Gasoline,641,Yes,240000,111
+Huracán,2021,Gasoline,631,Yes,265000,112
+Huracán,2021,Gasoline,631,Yes,275000,113
+Huracán,2021,Gasoline,631,Yes,270000,114
+Aventador,2021,Gasoline,769,Yes,560000,115
+Aventador,2021,Gasoline,769,Yes,570000,116
+Aventador,2021,Gasoline,769,Yes,565000,117
+Urus,2022,Gasoline,641,Yes,240000,118
+Urus,2022,Gasoline,641,Yes,250000,119
+Urus,2022,Gasoline,641,Yes,245000,120
+Huracán,2022,Gasoline,631,Yes,270000,121
+Huracán,2022,Gasoline,631,Yes,280000,122
+Huracán,2022,Gasoline,631,Yes,275000,123
+Aventador,2022,Gasoline,769,Yes,570000,124
+Aventador,2022,Gasoline,769,Yes,580000,125
+Aventador,2022,Gasoline,769,Yes,575000,126
+Urus,2023,Gasoline,641,Yes,250000,127
+Urus,2023,Gasoline,641,Yes,260000,128
+Urus,2023,Gasoline,641,Yes,255000,129
+Huracán,2023,Gasoline,631,Yes,280000,130
+Huracán,2023,Gasoline,631,Yes,290000,131
+Huracán,2023,Gasoline,631,Yes,285000,132
+Aventador,2023,Gasoline,769,Yes,580000,133
+Aventador,2023,Gasoline,769,Yes,590000,134
+Aventador,2023,Gasoline,769,Yes,585000,135
+Revuelto,2024,Hybrid,1001,Yes,500000,136
+Revuelto,2024,Hybrid,1001,Yes,520000,137
+Revuelto,2024,Hybrid,1001,Yes,510000,138
+Urus SE,2024,Hybrid,641,Yes,300000,139
+Urus SE,2024,Hybrid,641,Yes,320000,140
+Urus SE,2024,Hybrid,641,Yes,310000,141
+Huracán,2024,Gasoline,631,Yes,290000,142
+Huracán,2024,Gasoline,631,Yes,300000,143
+Huracán,2024,Gasoline,631,Yes,295000,144
+Revuelto,2025,Hybrid,1001,Yes,550000,145
+Revuelto,2025,Hybrid,1001,Yes,570000,146
+Revuelto,2025,Hybrid,1001,Yes,560000,147
+Urus SE,2025,Hybrid,641,Yes,330000,148
+Urus SE,2025,Hybrid,641,Yes,340000,149
+Urus SE,2025,Hybrid,641,Yes,335000,150
+Huracán (Temerario),2025,Hybrid,850,Yes,380000,151
+Huracán (Temerario),2025,Hybrid,850,Yes,390000,152
+Huracán (Temerario),2025,Hybrid,850,Yes,385000,153

@@ -1,0 +1,163 @@
+Model,Year,Region,Color,Sales Volume,Product_ID
+Urus,2020,EMEA,Black,4500,100
+Urus,2020,EMEA,Black,4500,101
+Urus,2020,EMEA,Black,4500,102
+Urus,2020,Americas,White,4800,100
+Urus,2020,Americas,White,4800,101
+Urus,2020,Americas,White,4800,102
+Urus,2020,APAC,Red,2700,100
+Urus,2020,APAC,Red,2700,101
+Urus,2020,APAC,Red,2700,102
+Huracán,2020,EMEA,Yellow,2500,103
+Huracán,2020,EMEA,Yellow,2500,104
+Huracán,2020,EMEA,Yellow,2500,105
+Huracán,2020,Americas,Orange,2600,103
+Huracán,2020,Americas,Orange,2600,104
+Huracán,2020,Americas,Orange,2600,105
+Huracán,2020,APAC,Black,1500,103
+Huracán,2020,APAC,Black,1500,104
+Huracán,2020,APAC,Black,1500,105
+Aventador,2020,EMEA,Black,600,106
+Aventador,2020,EMEA,Black,600,107
+Aventador,2020,EMEA,Black,600,108
+Aventador,2020,Americas,White,650,106
+Aventador,2020,Americas,White,650,107
+Aventador,2020,Americas,White,650,108
+Aventador,2020,APAC,Red,400,106
+Aventador,2020,APAC,Red,400,107
+Aventador,2020,APAC,Red,400,108
+Urus,2021,EMEA,Silver,5021,109
+Urus,2021,EMEA,Silver,5021,110
+Urus,2021,EMEA,Silver,5021,111
+Urus,2021,Americas,Black,5200,109
+Urus,2021,Americas,Black,5200,110
+Urus,2021,Americas,Black,5200,111
+Urus,2021,APAC,White,2780,109
+Urus,2021,APAC,White,2780,110
+Urus,2021,APAC,White,2780,111
+Huracán,2021,EMEA,Yellow,2586,112
+Huracán,2021,EMEA,Yellow,2586,113
+Huracán,2021,EMEA,Yellow,2586,114
+Huracán,2021,Americas,Orange,2700,112
+Huracán,2021,Americas,Orange,2700,113
+Huracán,2021,Americas,Orange,2700,114
+Huracán,2021,APAC,Black,1520,112
+Huracán,2021,APAC,Black,1520,113
+Huracán,2021,APAC,Black,1520,114
+Aventador,2021,EMEA,Black,798,115
+Aventador,2021,EMEA,Black,798,116
+Aventador,2021,EMEA,Black,798,117
+Aventador,2021,Americas,White,820,115
+Aventador,2021,Americas,White,820,116
+Aventador,2021,Americas,White,820,117
+Aventador,2021,APAC,Red,500,115
+Aventador,2021,APAC,Red,500,116
+Aventador,2021,APAC,Red,500,117
+Urus,2022,EMEA,Black,5367,118
+Urus,2022,EMEA,Black,5367,119
+Urus,2022,EMEA,Black,5367,120
+Urus,2022,Americas,White,5550,118
+Urus,2022,Americas,White,5550,119
+Urus,2022,Americas,White,5550,120
+Urus,2022,APAC,Red,3000,118
+Urus,2022,APAC,Red,3000,119
+Urus,2022,APAC,Red,3000,120
+Huracán,2022,EMEA,Yellow,3113,121
+Huracán,2022,EMEA,Yellow,3113,122
+Huracán,2022,EMEA,Yellow,3113,123
+Huracán,2022,Americas,Orange,3300,121
+Huracán,2022,Americas,Orange,3300,122
+Huracán,2022,Americas,Orange,3300,123
+Huracán,2022,APAC,Black,1900,121
+Huracán,2022,APAC,Black,1900,122
+Huracán,2022,APAC,Black,1900,123
+Aventador,2022,EMEA,Black,753,124
+Aventador,2022,EMEA,Black,753,125
+Aventador,2022,EMEA,Black,753,126
+Aventador,2022,Americas,White,780,124
+Aventador,2022,Americas,White,780,125
+Aventador,2022,Americas,White,780,126
+Aventador,2022,APAC,Red,480,124
+Aventador,2022,APAC,Red,480,125
+Aventador,2022,APAC,Red,480,126
+Urus,2023,EMEA,Black,6087,127
+Urus,2023,EMEA,Black,6087,128
+Urus,2023,EMEA,Black,6087,129
+Urus,2023,Americas,White,6200,127
+Urus,2023,Americas,White,6200,128
+Urus,2023,Americas,White,6200,129
+Urus,2023,APAC,Red,3100,127
+Urus,2023,APAC,Red,3100,128
+Urus,2023,APAC,Red,3100,129
+Huracán,2023,EMEA,Yellow,3962,130
+Huracán,2023,EMEA,Yellow,3962,131
+Huracán,2023,EMEA,Yellow,3962,132
+Huracán,2023,Americas,Orange,4000,130
+Huracán,2023,Americas,Orange,4000,131
+Huracán,2023,Americas,Orange,4000,132
+Huracán,2023,APAC,Black,2300,130
+Huracán,2023,APAC,Black,2300,131
+Huracán,2023,APAC,Black,2300,132
+Aventador,2023,EMEA,Black,63,133
+Aventador,2023,EMEA,Black,63,134
+Aventador,2023,EMEA,Black,63,135
+Aventador,2023,Americas,White,63,133
+Aventador,2023,Americas,White,63,134
+Aventador,2023,Americas,White,63,135
+Aventador,2023,APAC,Red,63,133
+Aventador,2023,APAC,Red,63,134
+Aventador,2023,APAC,Red,63,135
+Revuelto,2024,EMEA,Blue,1406,136
+Revuelto,2024,EMEA,Blue,1406,137
+Revuelto,2024,EMEA,Blue,1406,138
+Revuelto,2024,Americas,White,1500,136
+Revuelto,2024,Americas,White,1500,137
+Revuelto,2024,Americas,White,1500,138
+Revuelto,2024,APAC,Green,900,136
+Revuelto,2024,APAC,Green,900,137
+Revuelto,2024,APAC,Green,900,138
+Urus SE,2024,EMEA,Black,5662,139
+Urus SE,2024,EMEA,Black,5662,140
+Urus SE,2024,EMEA,Black,5662,141
+Urus SE,2024,Americas,Silver,5800,139
+Urus SE,2024,Americas,Silver,5800,140
+Urus SE,2024,Americas,Silver,5800,141
+Urus SE,2024,APAC,Red,3150,139
+Urus SE,2024,APAC,Red,3150,140
+Urus SE,2024,APAC,Red,3150,141
+Huracán,2024,EMEA,Yellow,3600,142
+Huracán,2024,EMEA,Yellow,3600,143
+Huracán,2024,EMEA,Yellow,3600,144
+Huracán,2024,Americas,Orange,3700,142
+Huracán,2024,Americas,Orange,3700,143
+Huracán,2024,Americas,Orange,3700,144
+Huracán,2024,APAC,Black,2200,142
+Huracán,2024,APAC,Black,2200,143
+Huracán,2024,APAC,Black,2200,144
+Revuelto,2025,EMEA,Red,1700,145
+Revuelto,2025,EMEA,Red,1700,146
+Revuelto,2025,EMEA,Red,1700,147
+Revuelto,2025,Americas,Blue,1800,145
+Revuelto,2025,Americas,Blue,1800,146
+Revuelto,2025,Americas,Blue,1800,147
+Revuelto,2025,APAC,Black,1650,145
+Revuelto,2025,APAC,Black,1650,146
+Revuelto,2025,APAC,Black,1650,147
+Urus SE,2025,EMEA,White,4650,148
+Urus SE,2025,EMEA,White,4650,149
+Urus SE,2025,EMEA,White,4650,150
+Urus SE,2025,Americas,Black,4800,148
+Urus SE,2025,Americas,Black,4800,149
+Urus SE,2025,Americas,Black,4800,150
+Urus SE,2025,APAC,Silver,2750,148
+Urus SE,2025,APAC,Silver,2750,149
+Urus SE,2025,APAC,Silver,2750,150
+Huracán (Temerario),2025,EMEA,Grey,1300,151
+Huracán (Temerario),2025,EMEA,Grey,1300,152
+Huracán (Temerario),2025,EMEA,Grey,1300,153
+Huracán (Temerario),2025,Americas,Orange,1400,151
+Huracán (Temerario),2025,Americas,Orange,1400,152
+Huracán (Temerario),2025,Americas,Orange,1400,153
+Huracán (Temerario),2025,APAC,White,1150,151
+Huracán (Temerario),2025,APAC,White,1150,152
+Huracán (Temerario),2025,APAC,White,1150,153
